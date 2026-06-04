@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Application Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        form {
+            width: 400px;
+            margin: auto;
+            border: 1px solid black;
+            padding: 20px;
+        }
+
+        input {
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            padding: 8px 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Job Application Form</h2>
+
+    <form>
+
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email"><br><br>
+
+        <label>Phone Number:</label><br>
+        <input type="tel" name="phone"><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <input type="radio" name="gender"> Other
+        <br><br>
+
+        <label>Skills:</label><br>
+        <input type="checkbox"> HTML<br>
+        <input type="checkbox"> CSS<br>
+        <input type="checkbox"> JavaScript<br>
+        <input type="checkbox"> Java<br>
+        <input type="checkbox"> Python<br><br>
+
+        <label>Resume Upload:</label><br>
+        <input type="file"><br><br>
+
+        <input type="submit" value="Submit" class="btn">
+
+    </form>
+
+</body>
+</html>
